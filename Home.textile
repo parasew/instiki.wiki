@@ -1,4 +1,5 @@
 Places To Go:
 
 * "Instiki Bug Tracker":http://bug.to/projects/instiki/issues
+* "More Instiki information":http://golem.ph.utexas.edu/wiki/instiki/show/HomePage
 * "Instiki Forum":http://rubyforum.at/
