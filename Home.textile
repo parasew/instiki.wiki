@@ -1,1 +1,4 @@
-Welcome to the instiki wiki!
+Places To Go:
+
+"Instiki Bug Tracker":http://bug.to/projects/instiki/issues
+"Instiki Forum":http://rubyforum.at/
