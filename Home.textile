@@ -1,5 +1,5 @@
 Places To Go:
 
 * "Instiki Bug Tracker":https://github.com/parasew/instiki/issues
-* "More Instiki information":http://golem.ph.utexas.edu/wiki/instiki/show/HomePage
-* "Instiki Forum":https://golem.ph.utexas.edu/forum/forums/instiki
+* "More Instiki information":http://golem.ph/wiki/instiki/show/HomePage
+* "Instiki Forum":https://golem.ph/forum/forums/instiki
